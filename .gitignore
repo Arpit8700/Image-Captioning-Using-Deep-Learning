@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+
+models/*.keras
+models/*.pkl
+
+dataset/Images/
+dataset/cleaned_captions.csv
